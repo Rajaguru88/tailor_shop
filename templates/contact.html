@@ -1,0 +1,55 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Mythili's Fashion Tailoring Shop</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'CSS/overall.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>Mythili's Fashion Tailoring Shop</h1>
+
+        <nav>
+            <a href="{%url 'home'%}">Home</a>
+            <a href="{%url 'about' %}">About</a>
+            <a href="{%url 'services' %}">Services</a>
+            <a href="{%url 'gallery' %}">Gallery</a>
+            <a href="{%url 'contact' %}">Contact</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Contact Us</h2>
+        <p>Have any questions? Contact us for more details.</p>
+
+        <h3>Shop Details</h3>
+        <p><b>Shop Name:</b> Mythili's Fashion Tailoring Shop</p>
+        <p><b>Phone:</b> Add your shop phone number</p>
+        <p><b>Address:</b> Add your shop address</p>
+        <p><b>Working Hours:</b> Monday to Saturday, 9 AM to 7 PM</p>
+
+        <h3>Send Us a Message</h3>
+
+        <form>
+            <label for="name">Your Name:</label><br>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+
+            <label for="email">Your Email:</label><br>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" name="message" rows="5" cols="30"
+                      required></textarea>
+            <br><br>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+</body>
+</html>

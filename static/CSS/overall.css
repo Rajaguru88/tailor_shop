@@ -1,0 +1,443 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF8F0;
+    color: #4A3728;
+}
+
+/* Header */
+header {
+    background-color: #FAF3E0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    border-bottom: 2px solid #C9A227;
+}
+
+.logo h2 {
+    color: #B8860B;
+    font-size: 28px;
+}
+
+.logo p {
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4A3728;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #C9A227;
+}
+
+/* Home */
+.home {
+    height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 50px;
+    background: linear-gradient(
+        to right,
+        #FFF8F0,
+        #F3E2BD
+    );
+}
+
+.home-content {
+    max-width: 550px;
+}
+
+.home h1 {
+    font-size: 45px;
+    color: #8B6914;
+    margin-bottom: 20px;
+}
+
+.home p {
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #C9A227;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+.btn:hover {
+    background-color: #A67C00;
+}
+
+/* About */
+.about {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.about h2,
+.services h2,
+.gallery h2,
+.contact h2 {
+    font-size: 30px;
+    color: #B8860B;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Services */
+.services {
+    text-align: center;
+    padding: 50px 30px;
+    background-color: #FAF3E0;
+}
+
+.service-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-box {
+    background-color: white;
+    border: 1px solid #E6C87A;
+    border-radius: 10px;
+    padding: 30px 20px;
+    width: 230px;
+}
+
+.service-box h3 {
+    color: #8B6914;
+    margin-bottom: 15px;
+}
+
+.service-box p {
+    line-height: 1.6;
+}
+
+/* Gallery */
+.gallery {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.gallery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.gallery img {
+    width: 280px;
+    height: 220px;
+    object-fit: cover;
+    border: 3px solid #E6C87A;
+    border-radius: 10px;
+}
+
+/* Contact */
+.contact {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #FAF3E0;
+}
+
+.contact p {
+    margin-bottom: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #4A3728;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Screen */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .home {
+        padding: 30px 20px;
+        height: auto;
+        min-height: 350px;
+    }
+
+    .home h1 {
+        font-size: 32px;
+    }
+
+    .service-container,
+    .gallery-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* about */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fffaf0;
+    color: #4b3621;
+}
+
+/* Header */
+header {
+    background-color: #f5e6c8;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #9b7028;
+    margin-bottom: 20px;
+}
+
+/* Navigation */
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #4b3621;
+    margin: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c49a3a;
+}
+
+/* About Section */
+section {
+    width: 80%;
+    margin: 30px auto;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid #e0c27b;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+/* Headings */
+section h2 {
+    color: #a67c27;
+    border-bottom: 2px solid #e0c27b;
+    padding-bottom: 10px;
+}
+
+section p {
+    font-size: 16px;
+}
+
+/* List */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Booking Link */
+section a {
+    display: inline-block;
+    background-color: #c49a3a;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+section a:hover {
+    background-color: #9b7028;
+}
+
+/* Footer */
+footer {
+    background-color: #f5e6c8;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+.service-box {
+    background-color: #fffaf0;
+    border: 1px solid #e0c27b;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 15px 0;
+}
+
+.service-box h3 {
+    color: #a67c27;
+}
+
+.service-box p {
+    color: #4b3621;
+}
+
+
+
+.gallery-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.gallery-box {
+    width: 250px;
+    background-color: #fffaf0;
+    border: 1px solid #e0c27b;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.gallery-box img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery-box h3 {
+    color: #a67c27;
+}
+
+
+.booking-section {
+    width: 80%;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid #e0c27b;
+    border-radius: 10px;
+}
+
+.booking-section h2 {
+    color: #a67c27;
+    text-align: center;
+}
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.booking-form label {
+    font-weight: bold;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    padding: 10px;
+    border: 1px solid #c49a3a;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.booking-form button {
+    background-color: #c49a3a;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.booking-form button:hover {
+    background-color: #9b7028;
+}
+
+
+.contact-section {
+    width: 80%;
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border: 2px solid #e0c27b;
+    border-radius: 10px;
+}
+
+.contact-section h2,
+.contact-section h3 {
+    color: #a67c27;
+}
+
+.shop-details {
+    background-color: #fffaf0;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px;
+    border: 1px solid #c49a3a;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.contact-form button {
+    background-color: #c49a3a;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #9b7028;
+}
+
+

@@ -1,0 +1,50 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Us - Mythili's Fashion Tailoring Shop</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'CSS/overall.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>Mythili's Fashion Tailoring Shop</h1>
+
+        <nav>
+            <a href="{%url 'home'%}">Home</a>
+            <a href="{%url 'about' %}">About</a>
+            <a href="{%url 'services' %}">Services</a>
+            <a href="{%url 'gallery' %}">Gallery</a>
+            <a href="{%url 'contact' %}">Contact</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>About Our Shop</h2>
+
+        <p>
+            Welcome to Mythili's Fashion Tailoring Shop!
+        </p>
+
+        <p>
+            We provide quality tailoring services with
+            beautiful designs and perfect fitting.
+            Our goal is to make every customer happy.
+        </p>
+
+        <h3>Why Choose Us?</h3>
+
+        <ul>
+            <li>Quality Stitching</li>
+            <li>Beautiful Designs</li>
+            <li>Perfect Fitting</li>
+            <li>Affordable Prices</li>
+            <li>On-Time Delivery</li>
+        </ul>
+    </section>
+
+
+</body>
+</html>

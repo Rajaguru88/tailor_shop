@@ -1,0 +1,59 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gallery - Mythili's Fashion Tailoring Shop</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'CSS/overall.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>Mythili's Fashion Tailoring Shop</h1>
+
+        <nav>
+            <a href="{%url 'home'%}">Home</a>
+            <a href="{%url 'about' %}">About</a>
+            <a href="{%url 'services' %}">Services</a>
+            <a href="{%url 'gallery' %}">Gallery</a>
+            <a href="{%url 'contact' %}">Contact</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Our Dress Designs</h2>
+        <p>Explore our beautiful tailoring designs.</p>
+
+        <div>
+            <h3>Blouse Designs</h3>
+            <img src="https://placehold.co/250x200?text=Blouse+Design"
+                 alt="Blouse Design" width="250">
+        </div>
+
+        <div>
+            <h3>Chudidar Designs</h3>
+            <img src="{% static 'CSS/image/%}"
+                 alt="Chudidar Design" width="250">
+        </div>
+
+        <div>
+            <h3>Traditional Dresses</h3>
+            <img src="https://placehold.co/250x200?text=Traditional+Dress"
+                 alt="Traditional Dress" width="250">
+        </div>
+
+        <div>
+            <h3>Kids Dress Designs</h3>
+            <img src="https://placehold.co/250x200?text=Kids+Dress"
+                 alt="Kids Dress" width="250">
+        </div>
+
+        <br>
+            <form action="{% url 'booking' %}" method="get">
+                {% csrf_token %}
+                <button type="submit" class="btn">Booking</button>
+            </form> 
+
+</body>
+</html>

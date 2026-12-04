@@ -1,0 +1,66 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Booking - Mythili's Fashion Tailoring Shop</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'CSS/overall.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>Mythili's Fashion Tailoring Shop</h1>
+
+        <nav>
+            <a href="{%url 'home'%}">Home</a>
+            <a href="{%url 'about' %}">About</a>
+            <a href="{%url 'services' %}">Services</a>
+            <a href="{%url 'gallery' %}">Gallery</a>
+            <a href="{%url 'contact' %}">Contact</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Book Your Stitching</h2>
+        <p>Fill in the details below to book your stitching service.</p>
+
+        <form>
+            <label for="name">Customer Name:</label><br>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" required>
+            <br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email">
+            <br><br>
+
+            <label for="service">Select Dress Type:</label><br>
+            <select id="service" name="service" required>
+                <option value="">-- Select Service --</option>
+                <option value="Blouse Stitching">Blouse Stitching</option>
+                <option value="Chudidar Stitching">Chudidar Stitching</option>
+                <option value="Saree Fall and Pico">Saree Fall and Pico</option>
+                <option value="Dress Alterations">Dress Alterations</option>
+                <option value="Kids Dress Stitching">Kids Dress Stitching</option>
+                <option value="Custom Dress Designing">Custom Dress Designing</option>
+            </select>
+            <br><br>
+
+            <label for="date">Booking Date:</label><br>
+            <input type="date" id="date" name="date" required>
+            <br><br>
+
+            <label for="message">Additional Requirements:</label><br>
+            <textarea id="message" name="message" rows="4" cols="30"></textarea>
+            <br><br>
+
+            <button type="submit" class="btn">Submit Booking</button>
+        </form>
+    </section>
+
+</body>
+</html>

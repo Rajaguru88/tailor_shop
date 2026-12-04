@@ -1,0 +1,68 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Services - Mythili's Fashion Tailoring Shop</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'CSS/overall.css' %}">
+</head>
+<body>
+
+    <header>
+        <h1>Mythili's Fashion Tailoring Shop</h1>
+
+        <nav>
+            <a href="{%url 'home'%}">Home</a>
+            <a href="{%url 'about' %}">About</a>
+            <a href="{%url 'services' %}">Services</a>
+            <a href="{%url 'gallery' %}">Gallery</a>
+            <a href="{%url 'contact' %}">Contact</a>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Our Tailoring Services</h2>
+        <p>We provide beautiful designs and perfect fitting for every occasion.</p>
+
+        <div>
+            <h3>1. Blouse Stitching</h3>
+            <p>Beautiful blouse designs with perfect fitting.</p>
+        </div>
+
+        <div>
+            <h3>2. Chudidar Stitching</h3>
+            <p>Stylish chudidar designs for everyday wear and special occasions.</p>
+        </div>
+
+        <div>
+            <h3>3. Saree Fall and Pico</h3>
+            <p>Neat saree fall and pico services with quality finishing.</p>
+        </div>
+
+        <div>
+            <h3>4. Dress Alterations</h3>
+            <p>We alter dresses to provide a comfortable and perfect fit.</p>
+        </div>
+
+        <div>
+            <h3>5. Kids Dress Stitching</h3>
+            <p>Beautiful and comfortable dresses for children.</p>
+        </div>
+
+        <div>
+            <h3>6. Custom Dress Designing</h3>
+            <p>Customised dress designs based on your preferences.</p>
+        </div>
+
+        <br>
+
+        <form action="{% url 'booking' %}" method="get">
+                {% csrf_token %}
+                <button type="submit" class="btn">Booking</button>
+            </form> 
+    </section>
+
+
+</body>
+</html>
